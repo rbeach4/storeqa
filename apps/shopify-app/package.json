@@ -1,0 +1,19 @@
+{
+  "name": "@launchqa/shopify-app",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app/",
+    "test": "vitest run --passWithNoTests",
+    "dev": "shopify app dev",
+    "build": "shopify app build",
+    "deploy": "shopify app deploy",
+    "clean": "rm -rf .cache build *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@launchqa/core": "workspace:*",
+    "@launchqa/db": "workspace:*",
+    "@launchqa/api": "workspace:*"
+  }
+}

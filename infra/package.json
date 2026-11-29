@@ -1,0 +1,25 @@
+{
+  "name": "@launchqa/infra",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint bin/ lib/",
+    "test": "vitest run --passWithNoTests",
+    "build": "tsc -p tsconfig.json",
+    "diff:dev": "cdk diff --all --context env=dev",
+    "diff:prod": "cdk diff --all --context env=prod",
+    "deploy:dev": "cdk deploy --all --require-approval never --context env=dev",
+    "deploy:prod": "cdk deploy --all --require-approval never --context env=prod",
+    "clean": "rm -rf cdk.out *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@launchqa/core": "workspace:*",
+    "aws-cdk-lib": "^2.100.0",
+    "constructs": "^10.0.0"
+  },
+  "devDependencies": {
+    "aws-cdk": "^2.100.0",
+    "ts-node": "^10.9.0"
+  }
+}
