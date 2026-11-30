@@ -11,7 +11,12 @@
     "clean": "rm -rf dist *.tsbuildinfo"
   },
   "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/lib-dynamodb": "^3.0.0",
     "@launchqa/core": "workspace:*",
     "@launchqa/db": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.0"
   }
 }
