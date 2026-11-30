@@ -1,5 +1,5 @@
 import * as cdk from 'aws-cdk-lib';
-import { Construct } from 'constructs';
+import type { Construct } from 'constructs';
 import { DynamoDbConstruct } from './constructs/dynamodb';
 import { StorageConstruct } from './constructs/storage';
 import { CdnConstruct } from './constructs/cdn';
